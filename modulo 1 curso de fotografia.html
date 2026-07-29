@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de Fotografía - Módulo 1: Fundamentos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .lesson {
+            display: none;
+        }
+        .lesson.active {
+            display: block;
+        }
+        h1, h2, h3 {
+            color: #2c3e50;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f4f4f4;
+        }
+        ul {
+            margin: 15px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+        button:disabled {
+            background-color: #bdc3c7;
+            cursor: not-allowed;
+        }
+        .counter {
+            text-align: center;
+            font-weight: bold;
+            color: #7f8c8d;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="counter" id="counter">Lección 1 de 12</div>
+
+    <!-- LECCIÓN 1 -->
+    <div class="lesson active" id="lesson-1">
+        <h2>Lección 1: Introducción a la Fotografía Digital</h2>
+        <p>La fotografía digital ha revolucionado la forma en que capturamos y compartimos el mundo que nos rodea. A diferencia de la época analógica, donde cada disparo dependía de rollos químicos con limitaciones estrictas de exposición, la tecnología digital nos ofrece inmediatez, retroalimentación instantánea y una capacidad de experimentación sin precedentes. Comprender los orígenes y la evolución de este medio es fundamental para cualquier fotógrafo que aspire a dominar tanto la técnica como el lenguaje visual contemporáneo.</p>
+        <p>En esta primera etapa, es vital entender que una cámara no es más que una caja oscura diseñada para controlar la entrada de luz. La luz es la materia prima indispensable; sin ella, no existe la imagen fotográfica. El proceso comienza cuando los rayos de luz reflejados por los sujetos atraviesan el sistema óptico y son proyectados hacia un elemento fotosensible. Este cambio de paradigma tecnológico permite no solo almacenar miles de imágenes en dispositivos compactos, sino también procesarlas digitalmente para corregir errores o potenciar la creatividad artística.</p>
+        <ul>
+            <li>La luz como elemento esencial y físico de la captura visual.</li>
+            <li>Transición histórica desde la emulsión química hasta el píxel digital.</li>
+            <li>Importancia de la experimentación inmediata y el flujo de trabajo moderno.</li>
+            <li>La cámara concebida como una herramienta de expresión artística y documental.</li>
+        </ul>
+        <table>
+            <tr>
+                <th>Característica</th>
+                <th>Fotografía Analógica</th>
+                <th>Fotografía Digital</th>
+            </tr>
+            <tr>
+                <td>Soporte</td>
+                <td>Rollo de película química</td>
+                <td>Sensor electrónico (CMOS / CCD)</td>
+            </tr>
+            <tr>
+                <td>Visualización</td>
+                <td>Diferida (requiere revelado químico)</td>
+                <td>Instantánea (pantalla o visor electrónico)</td>
+            </tr>
+            <tr>
+                <td>Capacidad</td>
+                <td>Limitada a 24 o 36 exposiciones</td>
+                <td>Amplia (depende de la tarjeta de memoria)</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- LECCIÓN 2 -->
+    <div class="lesson" id="lesson-2">
+        <h2>Lección 2: Tipos de Cámaras (Réflex, Mirrorless y Móviles)</h2>
+        <p>El mercado actual ofrece una amplia gama de dispositivos fotográficos, cada uno diseñado para suplir necesidades específicas de portabilidad, presupuesto y calidad de imagen. Conocer las diferencias estructurales entre los distintos sistemas ayuda a tomar decisiones informadas al momento de invertir en equipo fotográfico. Desde las tradicionales cámaras réflex hasta las modernas sin espejo y la omnipresencia de los teléfonos inteligentes, cada tecnología posee ventajas únicas que moldean la forma en que trabajamos en el campo.</p>
+        <p>Las cámaras réflex o DSLR han dominado la industria durante décadas gracias a su espejo interno y su visor óptico, ofreciendo una respuesta mecánica muy precisa y una autonomía de batería excelente. Por otro lado, las cámaras sin espejo o mirrorless eliminan este componente mecánico, permitiendo cuerpos mucho más ligeros, ráfagas de disparo ultrarrápidas y visores electrónicos avanzados que muestran la exposición real antes de disparar. Finalmente, los dispositivos móviles integran potentes procesadores y algoritmos de inteligencia artificial para compensar las limitaciones físicas de sus pequeños sensores.</p>
+        <table>
+            <tr>
+                <th>Tipo de Cámara</th>
+                <th>Mecanismo Principal</th>
+                <th>Ventaja Principal</th>
+            </tr>
+            <tr>
+                <td>Réflex (DSLR)</td>
+                <td>Espejo óptico y pentaprisma</td>
+                <td>Gran autonomía de batería y robustez</td>
+            </tr>
+            <tr>
+                <td>Sin Espejo (Mirrorless)</td>
+                <td>Visor electrónico sin espejo físico</td>
+                <td>Diseño compacto y ligereza estructural</td>
+            </tr>
+            <tr>
+                <td>Móviles / Smartphones</td>
+                <td>Sensores miniatura con IA computacional</td>
+                <td>Inmediatez y portabilidad absoluta</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Evaluación de las necesidades personales según el tipo de fotografía.</li>
+            <li>Impacto del tamaño del cuerpo en la ergonomía y comodidad de transporte.</li>
+            <li>Evolución tecnológica de los visores electrónicos frente a los ópticos.</li>
+            <li>El papel disruptivo de la fotografía computacional en los teléfonos modernos.</li>
+        </ul>
+    </div>
+
+    <!-- LECCIÓN 3 -->
+    <div class="lesson" id="lesson-3">
+        <h2>Lección 3: El Sensor Digital y los Píxeles</h2>
+        <p>El sensor digital es el corazón tecnológico de cualquier cámara moderna, funcionando como el equivalente directo de la película fotográfica tradicional. Está compuesto por una matriz de millones de elementos fotosensibles microscópicos conocidos como fotositos o píxeles. Cuando el obturador se abre, cada uno de estos puntos capta los fotones que impactan sobre su superficie y los convierte en una carga eléctrica proporcional a la intensidad lumínica recibida. Esta información es posteriormente interpretada por el procesador de la cámara para generar los colores y contrastes de la imagen digital.</p>
+        <p>Existen principalmente dos tecnologías de sensores en el mercado actual: CMOS (Complementary Metal-Oxide-Semiconductor) y CCD (Charge-Coupled Device). Los sensores CMOS se han convertido en el estándar indiscutible debido a su bajo consumo energético, velocidad de lectura superior y menor coste de fabricación. Asimismo, el tamaño físico del sensor influye directamente en la calidad general de la imagen, determinando aspectos críticos como el rango dinámico, la reproducción del color y el comportamiento ante situaciones de iluminación escasa o deficiente.</p>
+        <ul>
+            <li>Transformación de la energía lumínica en impulsos eléctricos digitales.</li>
+            <li>Diferencias técnicas fundamentales entre las arquitecturas CMOS y CCD.</li>
+            <li>Importancia crítica del tamaño físico del sensor frente a la cantidad de megapíxeles.</li>
+            <li>Relación directa entre el área del sensor y la gestión del rango dinámico.</li>
+        </ul>
+        <table>
+            <tr>
+                <th>Tamaño de Sensor</th>
+                <th>Factor de Recorte Típico</th>
+                <th>Uso Habitual</th>
+            </tr>
+            <tr>
+                <td>Full Frame (Completo)</td>
+                <td>1.0x</td>
+                <td>Fotografía profesional de estudio y paisaje</td>
+            </tr>
+            <tr>
+                <td>APS-C</td>
+                <td>1.5x o 1.6x</td>
+                <td>Cámaras semiprofesionales y aficionados avanzados</td>
+            </tr>
+            <tr>
+                <td>Micro Cuatro Tercios</td>
+                <td>2.0x</td>
+                <td>Sistemas compactos y videografía versátil</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- LECCIÓN 4 -->
+    <div class="lesson" id="lesson-4">
+        <h2>Lección 4: Óptica y Distancias Focales</h2>
+        <p>Los objetivos fotográficos son los ojos de la cámara; determinan no solo la cantidad de luz que ingresa al cuerpo, sino también la perspectiva, el campo de visión y la geometría general de la escena capturada. La distancia focal, medida milimétricamente desde el centro óptico de la lente hasta el plano focal del sensor, define categóricamente el tipo de lente con el que estamos trabajando. Comprender este concepto geométrico permite al fotógrafo seleccionar la herramienta idónea para cada género visual específico.</p>
+        <p>Las lentes se clasifican principalmente en tres grandes familias según su comportamiento focal: los grandes angulares, que amplían drásticamente el campo de visión y exageran la perspectiva espacial; los objetivos normales o estándar, que imitan de forma natural la visión humana sin deformar las proporciones; y los teleobjetivos, diseñados para acercar elementos distantes y comprimir visualmente los planos de profundidad. El dominio de estas ópticas es indispensable para controlar la narrativa visual y guiar la atención del espectador hacia el punto de interés principal.</p>
+        <table>
+            <tr>
+                <th>Clasificación Óptica</th>
+                <th>Distancia Focal (Equivalente)</th>
+                <th>Aplicación Principal</th>
+            </tr>
+            <tr>
+                <td>Gran Angular</td>
+                <td>Menor a 35mm</td>
+                <td>Paisajes, arquitectura e interiores</td>
+            </tr>
+            <tr>
+                <td>Normal / Estándar</td>
+                <td>Aproximadamente 50mm</td>
+                <td>Callejera, retratos ambientales y uso general</td>
+            </tr>
+            <tr>
+                <td>Teleobjetivo</td>
+                <td>Mayor a 70mm</td>
+                <td>Deportes, naturaleza salvaje y retratos cerrados</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Definición matemática y práctica de la distancia focal en milímetros.</li>
+            <li>Efectos de distorsión espacial generados por lentes angulares extremos.</li>
+            <li>Compresión de planos visuales característica de los grandes teleobjetivos.</li>
+            <li>Ventajas de utilizar ópticas de focal fija frente a los objetivos de zoom.</li>
+        </ul>
+    </div>
+
+    <!-- LECCIÓN 5 -->
+    <div class="lesson" id="lesson-5">
+        <h2>Lección 5: El Concepto de Exposición</h2>
+        <p>La exposición fotográfica es el proceso físico mediante el cual la luz disponible en una escena incide sobre el material fotosensible del sensor durante un intervalo determinado de tiempo. Lograr una exposición equilibrada significa que la imagen resultante refleja fielmente las condiciones lumínicas reales, sin presentar zonas excesivamente oscuras (subexpuestas) que oculten detalles en las sombras, ni áreas quemadas (sobreexpuestas) donde la información luminosa se pierda de manera irreversible en las altas luces.</p>
+        <p>Para controlar con precisión este fenómeno físico, el fotógrafo cuenta con tres herramientas o variables fundamentales que trabajan en completa sincronía: la apertura del diafragma, la velocidad de obturación y la sensibilidad ISO. Este conjunto de parámetros es conocido universalmente en la jerga fotográfica como el triángulo de exposición. Modificar cualquiera de estos tres factores altera directamente el resultado final, obligando a compensar los cambios en los otros dos para mantener un equilibrio técnico adecuado en la toma.</p>
+        <ul>
+            <li>Definición de exposición correcta, subexposición y sobreexposición técnica.</li>
+            <li>El principio de reciprocidad entre los tres pilares fundamentales de la cámara.</li>
+            <li>Importancia de analizar las condiciones de luz antes de configurar el equipo.</li>
+            <li>Uso de herramientas de medición para evitar la pérdida irreversible de datos.</li>
+        </ul>
+        <table>
+            <tr>
+                <th>Variable de Exposición</th>
+                <th>Elemento de Control</th>
+                <th>Efecto Secundario Principal</th>
+            </tr>
+            <tr>
+                <td>Apertura</td>
+                <td>Cuchillas del objetivo (Número f)</td>
+                <td>Profundidad de campo y nitidez óptica</td>
+            </tr>
+            <tr>
+                <td>Obturación</td>
+                <td>Cortinilla del cuerpo (Tiempo)</td>
+                <td>Congelación o estela del movimiento</td>
+            </tr>
+            <tr>
+                <td>ISO</td>
+                <td>Amplificación de señal del sensor</td>
+                <td>Aparición de ruido digital y grano</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- LECCIÓN 6 -->
+    <div class="lesson" id="lesson-6">
+        <h2>Lección 6: Apertura del Diafragma y Profundidad de Campo</h2>
+        <p>El diafragma es un dispositivo mecánico integrado en el interior del objetivo compuesto por una serie de pequeñas láminas traslapadas que pueden contraerse o expandirse, regulando físicamente el diámetro del haz de luz que atraviesa la óptica rumbo al sensor. Esta apertura se expresa mediante un valor matemático denominado número f. Un detalle fundamental que suele confundir a los principiantes es que los números f pequeños corresponden a aperturas grandes de diafragma, permitiendo el paso de una mayor cantidad de luz.</p>
+        <p>Más allá de regular la cantidad lumínica, la apertura del diafragma ejerce un control creativo absoluto sobre la profundidad de campo, es decir, la zona de nitidez aceptable que se extiende por delante y por detrás del punto exacto donde hemos enfocado. Utilizar aperturas muy abiertas genera fondos completamente difuminados y estéticos, mientras que cerrar el diafragma garantiza que elementos ubicados a distintas distancias aparezcan perfectamente nítidos y enfocados en el encuadre final.</p>
+        <table>
+            <tr>
+                <th>Valor de Apertura (Número f)</th>
+                <th>Tamaño del Orificio</th>
+                <th>Profundidad de Campo</th>
+            </tr>
+            <tr>
+                <td>f/1.4 - f/2.8</td>
+                <td>Muy abierto (máxima luz)</td>
+                <td>Muy reducida (fondo borroso / bokeh)</td>
+            </tr>
+            <tr>
+                <td>f/5.6 - f/8</td>
+                <td>Medio</td>
+                <td>Moderada (ideal para retratos grupales)</td>
+            </tr>
+            <tr>
+                <td>f/16 - f/22</td>
+                <td>Muy cerrado (mínima luz)</td>
+                <td>Amplia (todo enfocado, ideal paisajes)</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Relación inversa entre el valor del número f y la apertura física de la lente.</li>
+            <li>Concepto de profundidad de campo y su relevancia en la narrativa visual.</li>
+            <li>Creación artística del efecto bokeh mediante el uso de diafragmas abiertos.</li>
+            <li>Efectos indeseados de la difracción óptica al utilizar aperturas extremas.</li>
+        </ul>
+    </div>
+
+    <!-- LECCIÓN 7 -->
+    <div class="lesson" id="lesson-7">
+        <h2>Lección 7: Velocidad de Obturación y Movimiento</h2>
+        <p>El obturador es una compuerta mecánica o electrónica ubicada en el cuerpo de la cámara que permanece cerrada bloqueando el paso de la luz hacia el sensor hasta el preciso instante en que decidimos tomar la fotografía. La velocidad de obturación determina exactamente el lapso de tiempo durante el cual este mecanismo se mantiene abierto, permitiendo que los fotones incidan sobre el sensor digital. Se mide en segundos y fracciones de segundo, abarcando desde exposiciones de milisegundos hasta tiempos prolongados de varios minutos.</p>
+        <p>El control de esta variable otorga al fotógrafo un poder creativo único sobre el dinamismo y la acción de la escena. Seleccionar velocidades de obturación sumamente rápidas permite congelar acciones veloces con absoluta nitidez, como una gota de agua suspendida en el aire o un deportista en plena carrera. Por el contrario, emplear velocidades lentas introduce un desenfoque creativo intencional, ideal para transformar el flujo dinámico de cascadas y ríos en texturas sedosas o capturar estelas luminosas nocturnas.</p>
+        <ul>
+            <li>Funcionamiento mecánico de las cortinillas del obturador digital.</li>
+            <li>Uso de tiempos rápidos para la congelación absoluta de sujetos en movimiento.</li>
+            <li>Técnicas de larga exposición para generar efectos de movimiento artístico.</li>
+            <li>Necesidad imperativa del uso de soportes estables en velocidades bajas.</li>
+        </ul>
+        <table>
+            <tr>
+                <th>Rango de Velocidad</th>
+                <th>Ejemplo Práctico</th>
+                <th>Efecto Visual Obtenido</th>
+            </tr>
+            <tr>
+                <td>Rápida (1/1000s - 1/500s)</td>
+                <td>Deportes extremos, fauna en vuelo</td>
+                <td>Acción completamente congelada</td>
+            </tr>
+            <tr>
+                <td>Media (1/125s - 1/60s)</td>
+                <td>Caminatas urbanas, retratos casuales</td>
+                <td>Equilibrio natural sin estelas de pulso</td>
+            </tr>
+            <tr>
+                <td>Lenta (1s - 30s o más)</td>
+                <td>Paisajes marinos nocturnos, tráfico</td>
+                <td>Efecto seda en agua y rastros de luz</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- LECCIÓN 8 -->
+    <div class="lesson" id="lesson-8">
+        <h2>Lección 8: Sensibilidad ISO y Ruido Digital</h2>
+        <p>La sensibilidad ISO representa el tercer pilar fundamental dentro del triángulo de exposición fotográfica. En la era de la fotografía analógica, este valor indicaba la reacción química de la película ante la luz; en el entorno digital actual, el ISO corresponde al grado de amplificación electrónica que se aplica a la señal eléctrica capturada por el sensor antes de ser procesada por el software de la cámara. Este parámetro resulta sumamente útil cuando las condiciones lumínicas ambientales son deficientes y no podemos modificar la apertura ni la velocidad.</p>
+        <p>Sin embargo, el uso de valores de sensibilidad elevados conlleva una contrapartida técnica directa: la aparición de ruido digital. El ruido se manifiesta visualmente como una textura granulada molesta, pérdida de nitidez general y degradación en la fidelidad de los colores, especialmente en las zonas oscuras o sombras de la composición. Por esta razón, la recomendación estándar en la práctica fotográfica profesional es mantener el valor ISO lo más bajo posible, incrementándolo únicamente cuando no exista ninguna otra alternativa técnica viable.</p>
+        <table>
+            <tr>
+                <th>Rango de Sensibilidad ISO</th>
+                <th>Condiciones de Uso</th>
+                <th>Calidad de Imagen Resultante</th>
+            </tr>
+            <tr>
+                <td>ISO Bajo (100 - 200)</td>
+                <td>Luz de día abundante, estudios iluminados</td>
+                <td>Máxima nitidez, colores limpios, cero ruido</td>
+            </tr>
+            <tr>
+                <td>ISO Medio (400 - 800)</td>
+                <td>Interiores luminosos, atardeceres sutiles</td>
+                <td>Excelente calidad con mínima alteración</td>
+            </tr>
+            <tr>
+                <td>ISO Alto (1600 - 6400+)</td>
+                <td>Escenas nocturnas, auditorios oscuros</td>
+                <td>Presencia notable de ruido y pérdida de contraste</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Concepto de ganancia electrónica de la señal en el sensor digital.</li>
+            <li>Identificación visual del ruido cromático y de luminancia en las tomas.</li>
+            <li>Estrategias de compensación lumínica para evitar subir el ISO innecesariamente.</li>
+            <li>Evolución de los procesadores modernos en la supresión inteligente del ruido.</li>
+        </ul>
+    </div>
+
+    <!-- LECCIÓN 9 -->
+    <div class="lesson" id="lesson-9">
+        <h2>Lección 9: El Exposímetro y la Lectura de la Luz</h2>
+        <p>El exposímetro es el instrumento de medición de luz integrado en el interior de la cámara, encargado de evaluar la intensidad lumínica reflejada por los elementos de la escena antes de realizar el disparo. Su funcionamiento interno se basa en un estándar neutral conocido como gris medio, el cual refleja aproximadamente el 18% de la luz incidente. Cuando observamos el visor o la pantalla y visualizamos la escala numérica de exposición con su indicador oscilando hacia los extremos, estamos interactuando directamente con las lecturas de este sistema.</p>
+        <p>Existen diversos modos de medición en las cámaras modernas que determinan cómo el exposímetro analiza la luz de la escena: la medición matricial evalúa toda la superficie del encuadre de forma global; la medición ponderada al centro prioriza la zona central de la composición; y la medición puntual realiza una lectura hiper-local basada en un porcentaje mínimo del encuadre. Dominar estas opciones evita que superficies muy claras o muy oscuras engañen al sistema de medición de la cámara.</p>
+        <ul>
+            <li>Funcionamiento del estándar de gris medio al 18% en la medición.</li>
+            <li>Diferencias operativas entre los modos matricial, central y puntual.</li>
+            <li>Cómo evitar que fondos blancos o negros extremos arruinen la exposición.</li>
+            <li>Uso del histograma como herramienta analítica posterior a la captura.</li>
+        </ul>
+        <table>
+            <tr>
+                <th>Modo de Medición</th>
+                <th>Área de Análisis</th>
+                <th>Situación de Uso Recomendada</th>
+            </tr>
+            <tr>
+                <td>Matricial / Evaluativa</td>
+                <td>Toda la superficie del encuadre</td>
+                <td>Paisajes generales y escenas con luz uniforme</td>
+            </tr>
+            <tr>
+                <td>Ponderada al Centro</td>
+                <td>Zona central con predominio general</td>
+                <td>Retratos tradicionales y sujetos centrados</td>
+            </tr>
+            <tr>
+                <td>Puntual (Spot)</td>
+                <td>Un punto extremadamente pequeño (1-3%)</td>
+                <td>Escenas con alto contraste y contraluces fuertes</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- LECCIÓN 10 -->
+    <div class="lesson" id="lesson-10">
+        <h2>Lección 10: Modos de Disparo (P, A/Av, S/Tv, M)</h2>
+        <p>Los modos de disparo de la cámara representan el grado de control y autonomía que el fotógrafo decide asumir frente a los parámetros del triángulo de exposición. Mientras que el modo totalmente automático delega todas las decisiones técnicas en los algoritmos internos de la cámara, los modos semiautomáticos y manuales otorgan al creador el dominio creativo indispensable para materializar su visión artística exacta sin depender de automatismos imprecisos que suelen fallar en situaciones complejas de iluminación.</p>
+        <p>Los modos semiautomáticos más utilizados son la Prioridad a la Apertura (A o Av) y la Prioridad a la Obturación (S o Tv). En el primer caso, el fotógrafo fija manualmente el diafragma y el ISO, permitiendo que la cámara calcule el tiempo de obturación idóneo; en el segundo, el usuario controla la velocidad y el ISO, dejando que la cámara ajuste la apertura. Por su parte, el Modo Manual (M) exige el control absoluto y simultáneo de los tres parámetros por parte del operador.</p>
+        <table>
+            <tr>
+                <th>Modo de Disparo</th>
+                <th>Parámetros Controlados por el Usuario</th>
+                <th>Parámetros Calculados por la Cámara</th>
+            </tr>
+            <tr>
+                <td>Prioridad a la Apertura (A / Av)</td>
+                <td>Apertura de diafragma e ISO</td>
+                <td>Velocidad de obturación</td>
+            </tr>
+            <tr>
+                <td>Prioridad a la Obturación (S / Tv)</td>
+                <td>Velocidad de obturación e ISO</td>
+                <td>Apertura de diafragma</td>
+            </tr>
+            <tr>
+                <td>Modo Manual (M)</td>
+                <td>Apertura, Obturación e ISO (Todos)</td>
+                <td>Ninguno (Control total del fotógrafo)</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Ventajas de abandonar el modo completamente automático de la cámara.</li>
+            <li>Fluidez operativa de los modos semiautomáticos en reportajes rápidos.</li>
+            <li>Dominio total del entorno lumínico mediante el uso exclusivo del Modo Manual.</li>
+            <li>Comprensión de las situaciones idóneas para aplicar cada modalidad de disparo.</li>
+        </ul>
+    </div>
+
+    <!-- LECCIÓN 11 -->
+    <div class="lesson" id="lesson-11">
+        <h2>Lección 11: Sistemas de Enfoque Automático (AF-S y AF-C)</h2>
+        <p>El sistema de enfoque automático (Autofocus o AF) es la tecnología encargada de desplazar los elementos ópticos internos del objetivo para garantizar que los rayos de luz converjan exactamente sobre la superficie del sensor, logrando así una nitidez óptima en el sujeto protagonista. Las cámaras modernas emplean complejos algoritmos combinados de detección de fase y contraste para fijar el punto de nitidez en fracciones de segundo, permitiendo al fotógrafo concentrarse plenamente en la composición estética.</p>
+        <p>Para maximizar la eficacia de este sistema, es fundamental configurar el modo de enfoque adecuado según la naturaleza dinámica del sujeto. El modo AF-S (Autofocus Simple o One-Shot) está optimizado para elementos completamente estáticos, bloqueando el punto de enfoque en cuanto presionamos el disparador hasta la mitad. En contraste, el modo AF-C (Autofocus Continuo o Servo) mantiene un seguimiento activo y constante sobre sujetos en desplazamiento constante, recalculando la distancia en tiempo real.</p>
+        <table>
+            <tr>
+                <th>Modo de Enfoque</th>
+                <th>Comportamiento del Sistema</th>
+                <th>Sujetos Recomendados</th>
+            </tr>
+            <tr>
+                <td>AF-S (Simple / One-Shot)</td>
+                <td>Enfoca una vez y bloquea el punto al presionar</td>
+                <td>Paisajes, arquitectura, objetos estáticos</td>
+            </tr>
+            <tr>
+                <td>AF-C (Continuo / AI Servo)</td>
+                <td>Sigue recalculando mientras el botón esté a medias</td>
+                <td>Deportes, fauna salvaje, niños en movimiento</td>
+            </tr>
+            <tr>
+                <td>AF-A (Automático / Híbrido)</td>
+                <td>Alterna entre simple y continuo según la escena</td>
+                <td>Uso general variable y situaciones impredecibles</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Diferencias operativas entre la detección de fase y la detección de contraste.</li>
+            <li>Importancia de seleccionar el punto de enfoque de manera manual en la composición.</li>
+            <li>Uso avanzado del botón de disociación de enfoque (Back-Button Focus).</li>
+            <li>Optimización del sistema AF en condiciones de baja luminosidad ambiental.</li>
+        </ul>
+    </div>
+
+    <!-- LECCIÓN 12 -->
+    <div class="lesson" id="lesson-12">
+        <h2>Lección 12: Prevención de la Trepidación y Nitidez</h2>
+        <p>La obtención de imágenes nítidas y libres de defectos técnicos es la culminación de un correcto proceso fotográfico. Uno de los problemas más comunes que arruinan una toma excelente es la trepidación, un fenómeno caracterizado por la borrosidad general de la imagen provocada por las vibraciones involuntarias de las manos del fotógrafo al sostener el equipo durante exposiciones prolongadas. A mayor distancia focal, menor margen de error físico poseemos debido al efecto de magnificación óptica.</p>
+        <p>Para combatir eficazmente este problema técnico, existe una regla empírica clásica conocida como la regla de seguridad de velocidad de obturación, la cual establece que el tiempo de exposición nunca debe ser más lento que el inverso de la distancia focal utilizada en lentes de formato completo. Cuando las condiciones de luz exigen velocidades inferiores a este límite matemático, el uso de un trípode firme o la activación de sistemas de estabilización óptica integrados en el cuerpo o el objetivo se vuelven indispensables.</p>
+        <table>
+            <tr>
+                <th>Distancia Focal Utilizada</th>
+                <th>Velocidad Mínima sin Trípode (Regla de Seguridad)</th>
+                <th>Medida Preventiva Recomendada</th>
+            </tr>
+            <tr>
+                <td>Objetivo de 35mm</td>
+                <td>Al menos 1/35s</td>
+                <td>Sujeción firme de codos contra el torso</td>
+            </tr>
+            <tr>
+                <td>Objetivo de 50mm</td>
+                <td>Al menos 1/50s</td>
+                <td>Activar estabilizador óptico de la lente</td>
+            </tr>
+            <tr>
+                <td>Teleobjetivo de 200mm</td>
+                <td>Al menos 1/200s</td>
+                <td>Uso obligatorio de trípode o monopié rígido</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Definición técnica de la trepidación y diferencia frente al desenfoque creativo.</li>
+            <li>Aplicación práctica de la regla de velocidad inversa según el formato del sensor.</li>
+            <li>Uso correcto de estabilizadores mecánicos y electrónicos en situaciones difíciles.</li>
+            <li>Importancia de la postura corporal adecuada al sostener la cámara en mano.</li>
+        </ul>
+    </div>
+
+    <!-- NAVEGACIÓN -->
+    <div class="navigation">
+        <button id="prevBtn" onclick="changeLesson(-1)" disabled>Anterior</button>
+        <button id="nextBtn" onclick="changeLesson(1)">Siguiente</button>
+    </div>
+</div>
+
+<script>
+    let currentLesson = 1;
+    const totalLessons = 12;
+
+    function changeLesson(direction) {
+        document.getElementById(`lesson-${currentLesson}`).classList.remove('active');
+        currentLesson += direction;
+        document.getElementById(`lesson-${currentLesson}`).classList.add('active');
+        
+        document.getElementById('counter').innerText = `Lección ${currentLesson} de ${totalLessons}`;
+        
+        document.getElementById('prevBtn').disabled = currentLesson === 1;
+        document.getElementById('nextBtn').disabled = currentLesson === totalLessons;
+        
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
